@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.3.34",
-    "versionCode":  37,
-    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.34/SolaceOS-0.3.34.apk",
-    "sha256":  "2265b28b43fe20b3f000b408e88284e5b6ae931a8d739962856d76a2245d8d6d",
-    "notes":  "Queue messages while a reply runs (delivered at the next tool step or when it finishes, or right away with Send Now), Stop now works during tool calls, interrupted replies are saved, and phone and Desktop chats now show the same authors, tool calls, reasoning and images.",
+    "versionName":  "0.3.35",
+    "versionCode":  38,
+    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.35/SolaceOS-0.3.35.apk",
+    "sha256":  "0b39d37d5dadce1c36b2f5f663fb68aa9211ecaaac362f8c98918163cf82ee5e",
+    "notes":  "New theme: Crescent: rim-lit glowing controls. Pick your glow color in Settings ▸ Appearance",
     "minSupportedVersionCode":  3
 }
