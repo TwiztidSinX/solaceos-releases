@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.3.35",
-    "versionCode":  38,
-    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.35/SolaceOS-0.3.35.apk",
-    "sha256":  "0b39d37d5dadce1c36b2f5f663fb68aa9211ecaaac362f8c98918163cf82ee5e",
-    "notes":  "New theme: Crescent: rim-lit glowing controls. Pick your glow color in Settings ▸ Appearance",
+    "versionName":  "0.3.36",
+    "versionCode":  39,
+    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.36/SolaceOS-0.3.36.apk",
+    "sha256":  "bda6bdc7bd1e55fb864c3751d8d7054997fe893c4cb5ad407d54640d4ffd00ad",
+    "notes":  "Projects, videos, music and 3D from Desktop now open on your phone, and approvals pop up right in the app.",
     "minSupportedVersionCode":  3
 }
