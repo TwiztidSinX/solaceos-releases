@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.3.36",
-    "versionCode":  39,
-    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.36/SolaceOS-0.3.36.apk",
-    "sha256":  "bda6bdc7bd1e55fb864c3751d8d7054997fe893c4cb5ad407d54640d4ffd00ad",
-    "notes":  "Projects, videos, music and 3D from Desktop now open on your phone, and approvals pop up right in the app.",
+    "versionName":  "0.3.37",
+    "versionCode":  40,
+    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.37/SolaceOS-0.3.37.apk",
+    "sha256":  "a2091c13906b39a922d6a7829f4dfb2a93b28dcca7758fcdeb2545a563552f47",
+    "notes":  "Fixed the Analyze Image tool, to allow for Vision Enabled Models to review previously Viewed Images themselves, without the need to recall the Stella Role. To force Stella anyways, disable Vision for the selected Model. Useful if you want to keep Images of sensitive information on device for Local models only.",
     "minSupportedVersionCode":  3
 }
