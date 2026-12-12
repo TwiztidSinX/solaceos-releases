@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.3.37",
-    "versionCode":  40,
-    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.37/SolaceOS-0.3.37.apk",
-    "sha256":  "a2091c13906b39a922d6a7829f4dfb2a93b28dcca7758fcdeb2545a563552f47",
-    "notes":  "Fixed the Analyze Image tool, to allow for Vision Enabled Models to review previously Viewed Images themselves, without the need to recall the Stella Role. To force Stella anyways, disable Vision for the selected Model. Useful if you want to keep Images of sensitive information on device for Local models only.",
+    "versionName":  "0.3.38",
+    "versionCode":  41,
+    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.38/SolaceOS-0.3.38.apk",
+    "sha256":  "afa6e936f150a24e9116dcbd6edfa548725a254118ffad49bff7572eac414b11",
+    "notes":  "Adding new Heartbeat agent features to SolaceOS, and message Reactions to trigger model responses, settings cards in chat, long-press to react to a message.",
     "minSupportedVersionCode":  3
 }
