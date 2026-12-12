@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.3.38",
-    "versionCode":  41,
-    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.38/SolaceOS-0.3.38.apk",
-    "sha256":  "afa6e936f150a24e9116dcbd6edfa548725a254118ffad49bff7572eac414b11",
-    "notes":  "Adding new Heartbeat agent features to SolaceOS, and message Reactions to trigger model responses, settings cards in chat, long-press to react to a message.",
+    "versionName":  "0.3.39",
+    "versionCode":  42,
+    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.39/SolaceOS-0.3.39.apk",
+    "sha256":  "34c3be7d8fb482418b504c9ecca10bb0ae11aacaa0cd36267e35ebf03f099530",
+    "notes":  "Increasing abilities on the Agent ",
     "minSupportedVersionCode":  3
 }
