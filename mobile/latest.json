@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.3.39",
-    "versionCode":  42,
-    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.39/SolaceOS-0.3.39.apk",
-    "sha256":  "34c3be7d8fb482418b504c9ecca10bb0ae11aacaa0cd36267e35ebf03f099530",
-    "notes":  "Increasing abilities on the Agent ",
+    "versionName":  "0.3.40",
+    "versionCode":  43,
+    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.40/SolaceOS-0.3.40.apk",
+    "sha256":  "3ac68a02a7c6e24bbafc0912e4741f388229632d5cfcd9bab36eb1bb7a140c5a",
+    "notes":  "Moved the Reasoning/Effort sliders into main Chat UI.",
     "minSupportedVersionCode":  3
 }
