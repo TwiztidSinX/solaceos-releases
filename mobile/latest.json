@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.3.42",
-    "versionCode":  45,
-    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.42/SolaceOS-0.3.42.apk",
-    "sha256":  "34ee0bf0772bad98eb93966334957a91634e4a7f82d1120047f9de5d17888789",
-    "notes":  "Upgraded new Solstice Theme to cover all 4 seasons, as well as transitional periods between seasons. Each season has its own interactive tools for the models to use, and secrets for you to find.",
+    "versionName":  "0.3.43",
+    "versionCode":  46,
+    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.43/SolaceOS-0.3.43.apk",
+    "sha256":  "cc080b96bfc60360bd27ed4c31cbb026ab6a1b5e0cbb0bd35d4a5f05921eba5a",
+    "notes":  "Added another new Theme, called Paralax. Created by GPT-6.3 Astra, with a few secrets. Astra was trying to compete with Opus 5.6 on who could make the better theme.",
     "minSupportedVersionCode":  3
 }
