@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.3.41",
-    "versionCode":  44,
-    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.41/SolaceOS-0.3.41.apk",
-    "sha256":  "ab2f61bb55daf2500f781cc330bdb3c5663a5306945d16ae3ad76cf255bc955a",
-    "notes":  "Added new Solstice theme.",
+    "versionName":  "0.3.42",
+    "versionCode":  45,
+    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.42/SolaceOS-0.3.42.apk",
+    "sha256":  "34ee0bf0772bad98eb93966334957a91634e4a7f82d1120047f9de5d17888789",
+    "notes":  "Upgraded new Solstice Theme to cover all 4 seasons, as well as transitional periods between seasons. Each season has its own interactive tools for the models to use, and secrets for you to find.",
     "minSupportedVersionCode":  3
 }
