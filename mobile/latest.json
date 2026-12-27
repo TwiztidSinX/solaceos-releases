@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.3.43",
-    "versionCode":  46,
-    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.43/SolaceOS-0.3.43.apk",
-    "sha256":  "cc080b96bfc60360bd27ed4c31cbb026ab6a1b5e0cbb0bd35d4a5f05921eba5a",
-    "notes":  "Added another new Theme, called Paralax. Created by GPT-6.3 Astra, with a few secrets. Astra was trying to compete with Opus 5.6 on who could make the better theme.",
+    "versionName":  "0.3.44",
+    "versionCode":  47,
+    "apkUrl":  "https://github.com/TwiztidSinX/solaceos-releases/releases/download/mobile-v0.3.44/SolaceOS-0.3.44.apk",
+    "sha256":  "1990745c77bbd5b8fc3946f522ab2d5ab3e531bc2d99d0a3d58999860bf01628",
+    "notes":  "New voice for voice mode, with on-device Kokoro as automatic backup. Pick your voice in Settings and tap Test Voice to hear it. Solace also knows when a message was meant for Nova.",
     "minSupportedVersionCode":  3
 }
